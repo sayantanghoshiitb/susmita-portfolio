@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --color-background: #FDFCFA; /* sacred-cream */
+    --color-foreground: #2C2C2C; /* grounded-charcoal */
+    --color-card: #F7F5F2; /* subtle-warmth */
+    --color-card-foreground: #2C2C2C; /* grounded-charcoal */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #2C2C2C; /* grounded-charcoal */
+    --color-muted: #F7F5F2; /* subtle-warmth */
+    --color-muted-foreground: #6B6B6B; /* clear-hierarchy */
+    --color-border: #E5E5E5; /* light-gray-300 */
+    --color-input: #FFFFFF; /* white */
+    --color-ring: #8B4B9C; /* deep-spiritual-purple */
+
+    /* Brand Colors */
+    --color-primary: #e60505; /* deep-spiritual-purple */
+    --color-primary-foreground: #FFFFFF; /* white */
+    --color-secondary: #2D5A4A; /* grounding-forest-green */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    --color-accent: #D4A574; /* warm-gold */
+    --color-accent-foreground: #2C2C2C; /* grounded-charcoal */
+
+    /* Chakra Colors */
+    --color-root-chakra: #C41E3A; /* crimson */
+    --color-root-chakra-foreground: #FFFFFF; /* white */
+    --color-sacral-chakra: #FF8C00; /* dark-orange */
+    --color-sacral-chakra-foreground: #FFFFFF; /* white */
+    --color-solar-chakra: #FFD700; /* gold */
+    --color-solar-chakra-foreground: #2C2C2C; /* grounded-charcoal */
+    --color-heart-chakra: #32CD32; /* lime-green */
+    --color-heart-chakra-foreground: #FFFFFF; /* white */
+    --color-throat-chakra: #4169E1; /* royal-blue */
+    --color-throat-chakra-foreground: #FFFFFF; /* white */
+    --color-third-eye-chakra: #4B0082; /* indigo */
+    --color-third-eye-chakra-foreground: #FFFFFF; /* white */
+    --color-crown-chakra: #8B00FF; /* violet */
+    --color-crown-chakra-foreground: #FFFFFF; /* white */
+
+    /* Status Colors */
+    --color-success: #4A7C59; /* heart-chakra-green */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #B8860B; /* solar-plexus-gold */
+    --color-warning-foreground: #FFFFFF; /* white */
+    --color-error: #A0522D; /* root-chakra-earth */
+    --color-error-foreground: #FFFFFF; /* white */
+    --color-destructive: #A0522D; /* root-chakra-earth */
+    --color-destructive-foreground: #FFFFFF; /* white */
+
+    /* Radius */
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Typography Classes */
+  .font-playfair {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-inter {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-dancing {
+    font-family: 'Dancing Script', cursive;
+  }
+
+  /* Sacred Geometry Animations */
+  @keyframes chakra-wheel-rotate {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes breathing-pulse {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.02);
+    }
+  }
+
+  @keyframes golden-glow {
+    0%, 100% {
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    }
+    50% {
+      box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+    }
+  }
+
+  /* Utility Classes */
+  .chakra-wheel-rotate {
+    animation: chakra-wheel-rotate 2s linear infinite;
+  }
+
+  .breathing-animation {
+    animation: breathing-pulse 4s ease-in-out infinite;
+  }
+
+  .golden-glow {
+    animation: golden-glow 3s ease-in-out infinite;
+  }
+
+  .sacred-shadow {
+    box-shadow: 0 4px 20px rgba(139, 75, 156, 0.1);
+  }
+
+  .warm-shadow {
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.15);
+  }
+
+  /* Scroll Behavior */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Focus Styles */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2;
+  }
+}
